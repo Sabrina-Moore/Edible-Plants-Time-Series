@@ -1,0 +1,85 @@
+common_name,cultivation,temperature_germination,temperature_growing,days_germination,days_harvest
+Pea,Legume,24.0,4-24,6.0,55-75
+Beans (Runner),Legume,26.0,16-30,7.0,65-85
+Beans (French),Legume,26.0,16-30,7.0,40-55
+Beans (Broad),Legume,10.0,8-15,7.0,85-115
+Cabbage (Spring),Legume,26.0,7-30,4.0,55-85
+Broccoli,Brassica,30.0,7-30,4.0,55-85
+Brussels Sprouts,Brassica,26.0,7-30,4.0,180-210
+Cauliflower,Brassica,26.0,15-20,5.0,55-110
+Kale,Brassica,26.0,15-20,4.0,65-75
+Turnip,Brassica,30.0,5-24,3.0,45-70
+Zucchini or Courgette,Cucurbit,21.0,21-35,7.0,50-60
+Cucumber,Cucurbit,35.0,16-35,3.0,90-120
+Melon,Cucurbit,7.0,18-35,7.0,75-100
+Pumpkin,Cucurbit,35.0,21-35,4.0,90-120
+Water melon,Cucurbit,35.0,26-43,4.0,80-100
+Lettuce (Headed),Salad,24.0,4-27,3.0,45-100
+Celery,Salad,21.0,13-30,7.0,90-140
+Chicory,Salad,21.0,10-25,6.0,75-80
+Amaranth (Grain),Miscellaneous,,15-20,4.0,90-120
+Artichoke (Globe),Brassica,,10-24,16.0,100-150
+Artichoke (Jerusalem),Miscellaneous,14.0,18-32,14.0,110-150
+Asparagus,Miscellaneous,24.0,20-37,10.0,nan
+Aubergine,Solanaceae,30.0,24-32,4.0,65-80
+Beans (Borlotti),Legume,16.0,16-30,7.0,55-80
+Beetroot,Umbelliferae,30.0,10-30,4.0,55-80
+Bok Choy,Brassica,8.0,10-24,8.0,45-60
+Cabbage (Autumn red),Brassica,26.0,7-30,4.0,60-110
+Cabbage (Autumn),Brassica,26.0,7-30,4.0,60-110
+Cabbage (Chinese),Brassica,8.0,10-24,8.0,45-60
+Cabbage (Spring red),Brassica,26.0,7-30,4.0,60-110
+Cabbage (Summer red),Brassica,26.0,7-30,4.0,60-110
+Cabbage (Summer),Brassica,26.0,7-30,4.0,60-110
+Calabrese,Brassica,24.0,7-30,7.0,55-85
+Carrot,Umbelliferae,26.0,7-30,4.0,60-80
+Celeriac,Umbelliferae,,15-18,11.0,90-120
+Chilli Pepper,Solanaceae,30.0,17-34,10.0,60-90
+Chives,Allium,21.0,4-30,10.0,60-90
+Cress,Miscellaneous,,10-18,5.0,7-11
+Endive,Miscellaneous,21.0,10-25,6.0,70-85
+Fennel,Umbelliferae,21.0,15-30,7.0,80-110
+Garlic,Allium,,,,70-100
+Ginger,Miscellaneous,,,,240-270
+Kohlrabi,Brassica,26.0,,4.0,70-80
+Leek,Allium,21.0,,7.0,85-150
+Lettuce (Lambs/Corn Salad),Miscellaneous,13.0,4-27,7.0,30-60
+Lettuce (Loose Leaf),Miscellaneous,24.0,4-27,,60-90
+Winter Purslane (Miners lettuce),Miscellaneous,10.0,4-27,,60-90
+Mangetout,Legume,11.0,4-24,6.0,50-170
+Marrow,Cucurbit,21.0,,7.0,85-90
+Mizuna,Brassica,,,,21-50
+Mustard,Brassica,,,,30-50
+Okra,Miscellaneous,35.0,,6.0,50-60
+Onion,Allium,24.0,10-35,6.0,90-130
+Onion (Autumn planted),Allium,24.0,,6.0,90-130
+Onions (Perennial),Allium,24.0,,6.0,60-90
+Onions (Red),Allium,24.0,,6.0,90-130
+Parsnip,Umbelliferae,18.0,10-21,14.0,80-120
+Bell Pepper,Solanaceae,30.0,17-35,8.0,60-80
+Potatoes (Early),Solanaceae,,7-26,,90-115
+Potatoes (Main crop),Solanaceae,,7-26,,100-115
+Purslane,Miscellaneous,32.0,,,40-100
+Quinoa,Miscellaneous,,15-20,4.0,90-120
+Radish,Brassica,30.0,,4.0,25-50
+Rhubarb,Miscellaneous,21.0,24-41,7.0,nan
+Rocket,Brassica,,,6.0,40-90
+Salsify,Miscellaneous,21.0,,6.0,120-150
+Scorzonera (Black salsify),Miscellaneous,21.0,,6.0,120-150
+Shallots,Allium,24.0,,21.0,90-120
+Sorrel,Miscellaneous,20.0,,7.0,60-90
+Soybean,Legume,24.0,,,90-100
+Spinach,Chenopodiaceae,21.0,,5.0,50-65
+Spinach (New Zealand),Miscellaneous,,15-24,15.0,55-65
+Spinach (Perpetual),Chenopodiaceae,30.0,,4.0,30-45
+Spring Onion / Scallions,Allium,24.0,,6.0,60-90
+Squash (Summer),Cucurbit,35.0,10-32,4.0,45-75
+Squash (Winter),Cucurbit,35.0,10-32,5.0,85-120
+Swede / Rutabaga,Brassica,26.0,,4.0,80-100
+Sweet Potato,Miscellaneous,,21-26,,100-125
+Sweetcorn,Miscellaneous,30.0,16-35,3.0,70-100
+Swiss Chard,Chenopodiaceae,30.0,,4.0,50-60
+Tatsoi,Brassica,,,4.0,45-60
+Tomato (Cherry),Solanum,26.0,16-30,6.0,65-85
+Tomato (Regular),Solanum,26.0,16-30,6.0,65-85
+Winter Field Beans,Legume,10.0,,,90-180
