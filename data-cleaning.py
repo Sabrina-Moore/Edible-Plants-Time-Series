@@ -301,8 +301,8 @@ print(f"Harvest Time Clean:\n {harvest_time_clean.head(15)}\n")
 
 
 #convert table to csv
-#harvest_time_clean.to_csv('harvest_time_clean.csv', index=False)
+harvest_time_clean.to_csv('harvest_time_clean.csv', index=False)
 
 
-#print(harvest_time_clean.info())
+print(harvest_time_clean.info())
 
