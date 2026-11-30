@@ -249,7 +249,7 @@ print(f"Number of temp_growing rows with null values: {temp_growing_null_counter
 
 # extract the range and average 
 
-temp = harvest_time_clean['temperature_growing'].astype('string')
+temp = harvest_time_clean['temperature_growing'].astype('string').str.strip().str.rstrip('-')
 
 temp_bounds = temp.str.extract(r'^\s*(\d+)\s*[-–—]\s*(\d+)\s*$')
 temp_bounds = temp_bounds.astype(float)
